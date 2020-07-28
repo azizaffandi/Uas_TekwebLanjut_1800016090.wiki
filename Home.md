@@ -68,8 +68,37 @@ Disini saya akan membuat aplikasi berbasis angular serta CodeIgniter. Langkah-la
 
 17. Selanjutnya yaitu membuat alert saat datanya akan dihapus dengan memasukkan kode didalam file dialog-konfirmasi.component.html
 
+![17](https://user-images.githubusercontent.com/62317116/88666094-cc41da00-d109-11ea-8e6f-75b8e0525624.JPG)
+
+18. Selanjutnya yaitu memasukan kode didalam file dialog-konfirmasi.component.ts
+
+![18](https://user-images.githubusercontent.com/62317116/88666365-2cd11700-d10a-11ea-839b-aef03c50b102.JPG)
+
+19. selanjutnya yaitu menambahkan kode didalam file tambah-alamat.component.html untuk menambah data user.
+
+![19](https://user-images.githubusercontent.com/62317116/88666811-c698c400-d10a-11ea-87de-66ae8b71158f.JPG)
+
+20. Selanjutnya yaitu menambahkan kode didalam file tambah-alamat.component.ts
+
+![20](https://user-images.githubusercontent.com/62317116/88667017-0a8bc900-d10b-11ea-9a94-2e2c9b1067db.JPG)
+
+21. Selanjutnya yaitu saya akan membuat backend untuk buku alamat dan login dengan mendownload CodeIgniter. Setelah itu yaitu membuat database
+
+![21](https://user-images.githubusercontent.com/62317116/88668432-d3b6b280-d10c-11ea-91aa-f1097e82980a.JPG)
+
+22. Selanjutnya yaitu memngubah kode didalam file api.service.ts
+
+![22](https://user-images.githubusercontent.com/62317116/88668609-0b255f00-d10d-11ea-960a-2df1198384ca.JPG)
+
+23. Berikut adalah tampilan Login
+
+![23](https://user-images.githubusercontent.com/62317116/88668880-65262480-d10d-11ea-9494-db10dca88b33.JPG)
+
+24. Berikut adalah tampilan 
 
 
+
+ 
 
 
 
