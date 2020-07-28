@@ -94,27 +94,31 @@ Disini saya akan membuat aplikasi menggunakan front end(angular) dan back end(Co
 
 ![23](https://user-images.githubusercontent.com/62317116/88668880-65262480-d10d-11ea-9494-db10dca88b33.JPG)
 
-24. Berikut adalah tampilan halaman buku alamat
+24. Berikut tampilan ketika pada waktu login ada kesalahan
+
+![30](https://user-images.githubusercontent.com/62317116/88675052-bab1ff80-d114-11ea-825c-504756757006.JPG)
+
+25. Berikut adalah tampilan halaman buku alamat
 
 ![24](https://user-images.githubusercontent.com/62317116/88670023-c8648680-d10e-11ea-81c3-0016dee181df.JPG)
 
-25. Berikut tampilan ketika akan menambah data dan tampilan juga sama ketika ingin mengubah data.
+26. Berikut tampilan ketika akan menambah data dan tampilan juga sama ketika ingin mengubah data.
 
 ![25](https://user-images.githubusercontent.com/62317116/88670711-97388600-d10f-11ea-9387-ae2a111aff8c.JPG)
 
-26. Berikut adalah tampilan ketika data sudah ditambahkan 
+27. Berikut adalah tampilan ketika data sudah ditambahkan 
 
 ![26](https://user-images.githubusercontent.com/62317116/88671007-fac2b380-d10f-11ea-919b-1ccd1e4baaad.JPG)
 
-27. Berikut tampilan ketika ingin menghapus data
+28. Berikut tampilan ketika ingin menghapus data
 
 ![27](https://user-images.githubusercontent.com/62317116/88671794-edf28f80-d110-11ea-95e1-5d7d35f87e98.JPG)
 
-28. Berikut tampilan pada menu detail.
+29. Berikut tampilan pada menu detail.
 
 ![28](https://user-images.githubusercontent.com/62317116/88672657-e7184c80-d111-11ea-91c6-74058c50bd76.JPG)
 
-29. Berikut tampilan ketika salah satu data berhasil dihapus.
+30. Berikut tampilan ketika salah satu data berhasil dihapus.
 
 ![29](https://user-images.githubusercontent.com/62317116/88672915-3494b980-d112-11ea-829c-48e25245328b.JPG)
 
