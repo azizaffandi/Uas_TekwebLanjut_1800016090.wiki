@@ -14,7 +14,7 @@ Disini saya akan membuat aplikasi menggunakan front end(angular) dan back end(Co
 
 ![3](https://user-images.githubusercontent.com/62317116/88657549-4bc8ac80-d0fc-11ea-90ba-de78f3ebb196.JPG)
 
-4. Selanjutnya, saya akan membuat halaman login terkebuh dahulu yaitu memasukan kode di file material.ts
+4. Selanjutnya, saya akan membuat halaman login terlebih dahulu yaitu memasukan kode di file material.ts
 
 ![4](https://user-images.githubusercontent.com/62317116/88658130-29835e80-d0fd-11ea-9f7f-6b932c5398e1.JPG)
 
